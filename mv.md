@@ -30,5 +30,3 @@ mv: moved 'C:\Windows\Temp\bof_test\mv_b.txt' -> 'C:\Windows\Temp\bof_test\sampl
 ## Source
 - C source: [`output/mv/mv.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/mv/mv.c)
 - Compiled BOF: `output/mv/mv.x64.o`
-
-> If your beacon registered this BOF as `mv_bof` (collision with a bundled package), substitute that name in the examples.

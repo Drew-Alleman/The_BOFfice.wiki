@@ -35,5 +35,3 @@ C:\Windows\System32\drivers\etc\services
 ## Source
 - C source: [`output/find/find.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/find/find.c)
 - Compiled BOF: `output/find/find.x64.o`
-
-> If your beacon registered this BOF as `find_bof` (collision with a bundled package), substitute that name in the examples.

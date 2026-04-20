@@ -29,5 +29,3 @@ touch: C:\Windows\Temp\test.txt
 ## Source
 - C source: [`output/touch/touch.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/touch/touch.c)
 - Compiled BOF: `output/touch/touch.x64.o`
-
-> If your beacon registered this BOF as `touch_bof` (collision with a bundled package), substitute that name in the examples.

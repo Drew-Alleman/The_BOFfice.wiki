@@ -45,5 +45,3 @@ Examples:
 ## Source
 - C source: [`output/hexdump/hexdump.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/hexdump/hexdump.c)
 - Compiled BOF: `output/hexdump/hexdump.x64.o`
-
-> If your beacon registered this BOF as `hexdump_bof` (collision with a bundled package), substitute that name in the examples.

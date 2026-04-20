@@ -35,5 +35,3 @@ Examples:
 ## Source
 - C source: [`output/grep/grep.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/grep/grep.c)
 - Compiled BOF: `output/grep/grep.x64.o`
-
-> If your beacon registered this BOF as `grep_bof` (collision with a bundled package), substitute that name in the examples.

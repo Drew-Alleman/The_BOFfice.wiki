@@ -36,5 +36,3 @@ Uptime: 3 days, 03:18:37
 ## Source
 - C source: [`output/uptime/uptime.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/uptime/uptime.c)
 - Compiled BOF: `output/uptime/uptime.x64.o`
-
-> If your beacon registered this BOF as `uptime_bof` (collision with a bundled package), substitute that name in the examples.

@@ -29,5 +29,3 @@ Deleted: C:\Windows\Temp\bof_test\sample.txt
 ## Source
 - C source: [`output/rm/rm.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/rm/rm.c)
 - Compiled BOF: `output/rm/rm.x64.o`
-
-> If your beacon registered this BOF as `rm_bof` (collision with a bundled package), substitute that name in the examples.

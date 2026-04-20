@@ -29,5 +29,3 @@ Examples:
 ## Source
 - C source: [`output/wc/wc.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/wc/wc.c)
 - Compiled BOF: `output/wc/wc.x64.o`
-
-> If your beacon registered this BOF as `wc_bof` (collision with a bundled package), substitute that name in the examples.

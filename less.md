@@ -46,5 +46,3 @@ Examples:
 ## Source
 - C source: [`output/less/less.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/less/less.c)
 - Compiled BOF: `output/less/less.x64.o`
-
-> If your beacon registered this BOF as `less_bof` (collision with a bundled package), substitute that name in the examples.

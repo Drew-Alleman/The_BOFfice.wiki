@@ -35,5 +35,3 @@ copied 92 bytes
 ## Source
 - C source: [`output/cp/cp.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/cp/cp.c)
 - Compiled BOF: `output/cp/cp.x64.o`
-
-> If your beacon registered this BOF as `cp_bof` (collision with a bundled package), substitute that name in the examples.

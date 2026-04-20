@@ -42,5 +42,3 @@ Examples:
 ## Source
 - C source: [`output/head/head.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/head/head.c)
 - Compiled BOF: `output/head/head.x64.o`
-
-> If your beacon registered this BOF as `head_bof` (collision with a bundled package), substitute that name in the examples.

@@ -32,5 +32,3 @@ Attrs:    ...A.
 ## Source
 - C source: [`output/stat/stat.c`](https://github.com/Drew-Alleman/The_BOFfice/blob/main/output/stat/stat.c)
 - Compiled BOF: `output/stat/stat.x64.o`
-
-> If your beacon registered this BOF as `stat_bof` (collision with a bundled package), substitute that name in the examples.
