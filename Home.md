@@ -2,8 +2,6 @@
 
 Per-BOF reference for the [The_BOFfice](https://github.com/Drew-Alleman/The_BOFfice) BOF pack. Each page lists arguments, behavior, a working example, and a link to the C source.
 
-> **Naming heads-up.** Many of these collide with BOFs in Blight's bundled `AI` and `blight-bofs` packages, so on install Blight's collision resolver renames yours with a `_bof` suffix (e.g. `cp_bof`, `find_bof`, `touch_bof`). Substitute as needed; check `bof list --pkg the_boffice` to see what was registered.
-
 | BOF | Pretty Name | Quick Description |
 |-----|-------------|-------------------|
 | [`cp`](cp) | Copy File | Copy a file from one path to another, with optional overwrite control. |
